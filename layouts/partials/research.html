@@ -1,6 +1,6 @@
 <!-- Getting the name and title from members.yaml -->
 {{ $members := slice }}
-{{ with $.ctx.Site.Data.members }}
+{{ with hugo.Data.members }}
     {{ range $category := . }}
         {{ range $member := . }}
             {{ $members = append $member $members }}
